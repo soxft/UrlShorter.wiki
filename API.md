@@ -10,17 +10,17 @@
 ## 返回:
 ### json 返回示例
 ```JSON
-//失败
 {
     "code": 1001,
     "msg": "url不能为空",
-    "url": ""
+    "url": "",
+    "/**/": "失败返回"
 }
-//成功
 {
     "code": 0,
     "msg": "success",
-    "url": "https://example.com/success"
+    "url": "https://example.com/success",
+    "/**/": "成功返回"
 }
 ```
 ### xml 返回示例
