@@ -1,5 +1,7 @@
 # API
->POST/GET /api/url 
+> POST /api/url 
+>
+> GET /api/url 
 
 ## 请求参数:
 
